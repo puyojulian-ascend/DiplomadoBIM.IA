@@ -246,6 +246,16 @@ deck.html#s=01-generalidades&preview=1
 
 Sin `preview`, esa misma sesión les muestra "Sesión en preparación" a los estudiantes.
 
+### Un deck fuera del manifiesto
+
+Si el `.md` existe en `sessions/` pero **no** tiene entrada en `manifest.json`, el reproductor
+lo abre por URL directa sin bloquearlo y la portada no lo lista. Sirve para material que no
+es de las 12 sesiones: el **Módulo 13** (`13-ia-implementacion-bim`), asincrónico, para el
+curso de implementación BIM del IDU, vive así a propósito. Sus recursos (`recursos/asincronico/`
+y `talleres/taller-13.md`) van en `recursos/manifest.json` con `"sesion": 13`, que al no existir
+en el manifiesto de sesiones los deja abiertos en `doc.html`. El encabezado admite `sesion:`
+con texto (`asincrónica`): se imprime tal cual en portada y barra.
+
 ---
 
 ## 6. Cambiar los colores de todo el sitio

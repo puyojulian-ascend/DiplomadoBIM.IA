@@ -219,6 +219,7 @@ Nada de esto se proyecta. Todo se entrega o lo usa el docente.
 | `docs/recursos/fichas/` | Una ficha de bolsillo imprimible por sesión. El objeto memorable hecho papel. |
 | `docs/recursos/talleres/` | La hoja de trabajo del taller de 15 minutos, atada al caso. |
 | `docs/notas/` | El guion del docente: minutado, beats, las preguntas exactas para el auditorio, qué hacer si nadie contesta, y las fuentes de cada cifra citada. |
+| `docs/recursos/asincronico/` | El programa del **Módulo 13**, asincrónico, para el curso de implementación BIM del IDU. No es parte del arco de las 12 sesiones: reutiliza los objetos y los ejercicios de los talleres, pero **sobre un caso propio**, el Edificio Manzana 7 (`recursos/caso-manzana7/`, generado por `generar-expediente.js`), porque el único modelo que se muestra ahí es estructural. El Corredor Av. Guayacanes no aparece en el módulo. Su cuaderno es `talleres/taller-13.md`; su guion, `notas/13-ia-implementacion-bim.md`; su versión de lectura se genera con `asincronico/deck-a-lectura.js`. |
 
 El motor de presentación **no tiene notas del orador**. Por eso el guion vive aparte, en
 Markdown, y se lee en una segunda pantalla o impreso.

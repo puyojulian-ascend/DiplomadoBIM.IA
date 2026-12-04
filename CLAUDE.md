@@ -65,7 +65,7 @@ Puntos que requieren leer varios archivos para entenderse:
   (genera la portada solo), `---` como separador de diapositivas, `^^ Texto` como eyebrow
   (`A / B` atenúa lo anterior a la barra), y directivas `:::nombre ... :::` anidables
   (`split`, `split-3`, `split-6`, `stack`, `card [Etiqueta] Título`, `note`/`warn`/`ok`,
-  `spoiler`, `diagram`, y las hoja `metrics`/`chips`/`flow`). Las directivas **no** se
+  `spoiler` (con `plain` esconde cualquier bloque sin recuadro), `diagram`, y las hoja `metrics`/`chips`/`flow`). Las directivas **no** se
   interpretan dentro de bloques de código con backticks.
 - **Dos comportamientos acoplados al parser.** Una `:::card` que contiene un `:::diagram` se
   convierte en `<details>` (texto en `<summary>`, gráfico revelable al clic). Un `:::spoiler`

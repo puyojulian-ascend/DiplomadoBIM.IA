@@ -1,0 +1,23 @@
+id_contenedor,nombre_archivo,tipo_documento,disciplina,estado,revision,fecha_estado,cargado_por,concepto_interventoria,aprobado_publicacion
+M7-GEN-EIR-0001,M7-GEN-EIR-0001_Anexo-Tecnico-7-Requisitos-Informacion-BIM.pdf,Anexo tecnico,General,Publicado,2.0,2025-05-12,ADEP,,ADEP
+M7-GEN-PEB-0001,M7-GEN-PEB-0001_Plan-Ejecucion-BIM.pdf,Plan de ejecucion BIM,General,Publicado,1.1,2025-05-30,Consorcio Paramo,Aprobado,ADEP
+M7-GEN-MID-0001,M7-GEN-MID-0001_Plan-Entregas-Informacion.xlsx,Plan de entregas,General,Publicado,1.0,2025-05-30,Consorcio Paramo,Aprobado,ADEP
+M7-GEO-INF-0001,M7-GEO-INF-0001_Estudio-Geotecnico.pdf,Informe,Geotecnia,Publicado,1.0,2025-04-20,Consorcio Paramo,Aprobado,ADEP
+M7-FED-MOD-0001,M7-FED-MOD-0001_Modelo-Federado.ifc,Modelo federado,Coordinacion,Archivado,MOD-FED-v2,2025-06-06,Consorcio Paramo,Devuelto,
+M7-FED-MOD-0001,M7-FED-MOD-0001_Modelo-Federado.ifc,Modelo federado,Coordinacion,Archivado,MOD-FED-v3,2025-06-27,Consorcio Paramo,Aprobado con observaciones,
+M7-FED-MOD-0001,M7-FED-MOD-0001_Modelo-Federado.ifc,Modelo federado,Coordinacion,Publicado,MOD-FED-v4,2025-07-11,Consorcio Paramo,Aprobado,ADEP
+M7-FED-MOD-0001,M7-FED-MOD-0001_Modelo-Federado.ifc,Modelo federado,Coordinacion,Trabajo en curso,MOD-FED-v5,2025-07-29,Consorcio Paramo,,
+M7-EST-MOD-0001,M7-EST-MOD-0001_Modelo-Estructural.rvt,Modelo de disciplina,Estructura,Compartido,v4,2025-07-11,Consorcio Paramo,Aprobado,
+M7-ARQ-MOD-0001,M7-ARQ-MOD-0001_Modelo-Arquitectonico.rvt,Modelo de disciplina,Arquitectura,Compartido,v4,2025-07-11,Consorcio Paramo,Aprobado,
+M7-EST-MEM-0001,M7-EST-MEM-0001_Memoria-de-Calculo.pdf,Memoria,Estructura,Compartido,1.0,2025-07-11,Consorcio Paramo,En revision,
+M7-COO-INF-0001,M7-COO-INF-0001_Informe-Interferencias.bcf,Informe de interferencias,Coordinacion,Compartido,R01,2025-07-01,Consorcio Paramo,Devuelto,
+M7-COO-INF-0001,M7-COO-INF-0001_Informe-Interferencias.bcf,Informe de interferencias,Coordinacion,Compartido,R02,2025-07-15,Consorcio Paramo,Pendiente,
+M7-EST-PLN-0012,M7-EST-PLN-0012_Planta-Estructural-Sotano.pdf,Plano,Estructura,Publicado,P02,2025-07-18,Consorcio Paramo,,
+M7-EST-PLN-0013,M7-EST-PLN-0013_Planta-Estructural-Nivel-1.pdf,Plano,Estructura,Compartido,P01,2025-07-18,Consorcio Paramo,Aprobado,
+,Planta sotano final v3 (2).dwg,Plano,,Compartido,,2025-07-20,Consorcio Paramo,,
+M7-GEN-ICM-0001,M7-GEN-ICM-0001_Informe-Calidad-Modelo-H1.pdf,Informe de calidad,General,Publicado,1.0,2025-05-30,Consorcio Paramo,Aprobado,ADEP
+M7-GEN-ICM-0002,M7-GEN-ICM-0002_Informe-Calidad-Modelo-H2-parcial.pdf,Informe de calidad,General,Compartido,1.0,2025-07-22,svc-integracion,,
+M7-EST-LST-0001,M7-EST-LST-0001_Listado-Columnas-Sin-Resistencia.xlsx,Listado,Estructura,Trabajo en curso,0.1,2025-07-25,Consorcio Paramo,,
+M7-GEN-ACT-0014,M7-GEN-ACT-0014_Acta-Comite-14.pdf,Acta,General,Publicado,1.0,2025-06-18,ADEP,,ADEP
+M7-GEN-ACT-0015,M7-GEN-ACT-0015_Acta-Comite-15.pdf,Acta,General,Publicado,1.0,2025-07-02,ADEP,,ADEP
+M7-GEN-ACT-0016,M7-GEN-ACT-0016_Acta-Comite-16.pdf,Acta,General,Publicado,1.0,2025-07-16,ADEP,,ADEP

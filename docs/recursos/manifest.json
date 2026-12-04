@@ -44,6 +44,40 @@
       ]
     },
     {
+      "nombre": "Módulo 13 · IA para la implementación BIM",
+      "items": [
+        { "archivo": "asincronico/programa-ia-implementacion-bim.md", "titulo": "Programa del módulo", "desc": "Objetivos, seis unidades, distribución de las 18 horas, metodología, evaluación y recursos. Módulo de cierre del curso de implementación BIM del IDU.", "sesion": 13, "tipo": "doc" },
+        { "archivo": "asincronico/modulo-13-lectura.md", "titulo": "Módulo 13 · versión de lectura", "desc": "El contenido completo del módulo en texto corrido, sin láminas, para leer o imprimir en PDF.", "sesion": 13, "tipo": "doc" },
+        { "archivo": "talleres/taller-13.md", "titulo": "Cuaderno de trabajo · IA para la implementación BIM", "desc": "Seis partes, una por unidad, con autoevaluación. Asincrónico e individual; se entrega completo al cierre.", "sesion": 13, "tipo": "doc", "editable": true }
+      ]
+    },
+    {
+      "nombre": "Expediente del caso · Edificio Manzana 7",
+      "items": [
+        { "archivo": "caso-manzana7/caso-edificio-manzana7.md",       "titulo": "El caso",                      "desc": "Brief del edificio ficticio del Módulo 13, armado alrededor de un modelo estructural en Revit.", "sesion": 13, "tipo": "doc" },
+        { "archivo": "caso-manzana7/elementos-manzana7.csv",          "titulo": "Elementos del Manzana 7",      "desc": "Export del modelo estructural, sótano y nivel 1: 238 registros sacados del modelo, con defectos plantados.", "sesion": 13, "tipo": "descarga" },
+        { "archivo": "caso-manzana7/pliego-anexo-tecnico-fragmento.md", "titulo": "Anexo Técnico 7",            "desc": "Capítulos 4 y 5: requisitos de entrega y procesos de coordinación.", "sesion": 13, "tipo": "doc" },
+        { "archivo": "caso-manzana7/actas-comite-fragmento.md",       "titulo": "Actas de comité 14, 15 y 16",  "desc": "Las decisiones que modificaron el anexo.", "sesion": 13, "tipo": "doc" },
+        { "archivo": "caso-manzana7/interferencias-manzana7.csv",     "titulo": "Informe de interferencias",    "desc": "Export del informe de coordinación del modelo federado. 31 incidencias.", "sesion": 13, "tipo": "descarga" },
+        { "archivo": "caso-manzana7/cde-listado-manzana7.csv",        "titulo": "Listado del CDE",              "desc": "Export del contenido del CDE del Manzana 7 al 31/07/2025. 22 registros en los cuatro estados.", "sesion": 13, "tipo": "descarga" },
+        { "archivo": "caso-manzana7/historico-costos-edificaciones.csv", "titulo": "Histórico de 40 edificaciones", "desc": "Presupuesto y ejecución real de edificaciones anteriores de la entidad.", "sesion": 13, "tipo": "descarga" },
+        { "archivo": "caso-manzana7/catalogo-reglas-calidad.md",      "titulo": "Catálogo de reglas de calidad", "desc": "Reglas de validación del Manzana 7 con fuente, alcance y severidad, y la regla de prioridad.", "sesion": 13, "tipo": "doc" }
+      ]
+    },
+    {
+      "nombre": "Expediente del caso · copias en Word, Excel y PowerPoint",
+      "items": [
+        { "archivo": "caso-manzana7/anexo-tecnico-7-fragmento.docx",      "titulo": "Anexo Técnico 7 (Word)",             "desc": "El mismo fragmento del anexo, como circula en una entidad. Para adjuntar a una IA o cargar en un asistente.", "sesion": 13, "tipo": "descarga" },
+        { "archivo": "caso-manzana7/actas-comite-14-15-16.docx",         "titulo": "Actas de comité 14, 15 y 16 (Word)", "desc": "Las tres actas en un solo documento.", "sesion": 13, "tipo": "descarga" },
+        { "archivo": "caso-manzana7/catalogo-reglas-calidad.docx",       "titulo": "Catálogo de reglas de calidad (Word)", "desc": "El catálogo C-01 a C-07 y la regla de prioridad.", "sesion": 13, "tipo": "descarga" },
+        { "archivo": "caso-manzana7/presentacion-comite-16-entrega-h2.pptx", "titulo": "Presentación del Consorcio al comité 16 (PowerPoint)", "desc": "Lo que el contratista dijo de la entrega parcial H-2. Seis láminas; dos de sus cifras no cuadran con el export.", "sesion": 13, "tipo": "descarga" },
+        { "archivo": "caso-manzana7/elementos-manzana7.xlsx",            "titulo": "Elementos del Manzana 7 (Excel)",    "desc": "El export de elementos con los mismos 238 registros y los mismos defectos que el CSV.", "sesion": 13, "tipo": "descarga" },
+        { "archivo": "caso-manzana7/interferencias-manzana7.xlsx",       "titulo": "Informe de interferencias (Excel)",  "desc": "El informe R02 en hoja de cálculo.", "sesion": 13, "tipo": "descarga" },
+        { "archivo": "caso-manzana7/cde-listado-manzana7.xlsx",          "titulo": "Listado del CDE (Excel)",            "desc": "Los 22 contenedores al 31/07/2025.", "sesion": 13, "tipo": "descarga" },
+        { "archivo": "caso-manzana7/historico-costos-edificaciones.xlsx", "titulo": "Histórico de 40 edificaciones (Excel)", "desc": "Presupuesto y ejecución real, en hoja de cálculo.", "sesion": 13, "tipo": "descarga" }
+      ]
+    },
+    {
       "nombre": "Expediente del caso · Corredor Av. Guayacanes",
       "items": [
         { "archivo": "caso/caso-corredor-guayacanes.md",        "titulo": "El caso",                 "desc": "Brief del corredor ficticio que atraviesa todo el curso.", "sesion": 2, "tipo": "doc" },

@@ -125,6 +125,9 @@
       // Recuadro que no se muestra al entrar a la lámina: espera a que el docente pulse →.
       // El envoltorio exterior es el que colapsa, así el .callout de adentro conserva su caja.
       case 'spoiler': {
+        // `:::spoiler plain` esconde cualquier bloque (tarjetas, columnas, chips) sin envolverlo
+        // en un recuadro; sirve cuando la lámina hace una pregunta y la respuesta va después del →.
+        if (arg === 'plain') return '<div class="spoiler"><div>' + inner + '</div></div>';
         var flavor = /^(note|warn|ok)$/.test(arg) ? arg : 'warn';
         return '<div class="spoiler"><div class="callout ' + flavor + '">' + inner + '</div></div>';
       }

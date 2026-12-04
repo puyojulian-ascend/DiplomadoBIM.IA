@@ -121,6 +121,25 @@ Idea clave o conclusión (borde verde).
 :::
 ```
 
+#### Revelado con el → (spoiler)
+```markdown
+:::spoiler ok
+Este aviso no se muestra al entrar a la diapositiva: aparece con el primer →.
+:::
+
+:::spoiler plain
+:::split
+:::card [Respuesta] También se pueden esconder tarjetas o columnas
+Sin recuadro alrededor. El → siguiente las revela; el que sigue, recién avanza.
+:::
+:::
+:::
+```
+- `:::spoiler` solo, o con `note`/`warn`/`ok`, esconde un aviso de ese color.
+- `:::spoiler plain` esconde **cualquier bloque** sin recuadro. Sirve cuando la diapositiva hace una
+  pregunta y la respuesta tiene que esperar a que avances. Si hay varios, se revelan en orden, uno
+  por →; la tecla `s` revela todos los pendientes.
+
 #### Métricas, etiquetas y flujos
 ```markdown
 :::metrics
@@ -201,6 +220,70 @@ El campo `"estado"` de cada sesión en `manifest.json` decide el acceso:
 **Previsualizar un borrador bloqueado** (solo docentes): agregá `&preview=1` al final
 de la URL, por ejemplo `deck.html#s=05-visual-presentaciones&preview=1`.
 
+**Un deck que no está en `manifest.json`** se abre igual por URL directa, pero no aparece
+en la portada ni la bloquea nadie. Es la forma de tener material de otro curso dentro del
+mismo sitio; así vive el Módulo 13 (ver la sección siguiente).
+
+### Cuadernos rellenables (`"editable": true`)
+
+Un recurso de `recursos/manifest.json` con `"editable": true` pasa por `fill.js`, que
+convierte partes del Markdown en campos para que el estudiante escriba, sin que marques nada
+especial en el archivo:
+
+| Escribís… | Y aparece… |
+|---|---|
+| Bloque de código (tres acentos graves) **sin lenguaje** | Un área de escritura |
+| Bloque de código **con lenguaje** (p. ej. `text`) | Código para copiar, no un campo |
+| Celda de tabla **vacía** | Un campo de una línea |
+| `- [ ] Texto` | Una casilla marcable |
+
+Las respuestas se guardan en el navegador y se descargan reinyectadas en el Markdown. Si
+querés mostrar una instrucción o un prompt que el estudiante deba copiar, ponele lenguaje al
+bloque; si lo dejás sin lenguaje, se vuelve un campo vacío.
+
+### Material fuera de las 12 sesiones: el Módulo 13
+
+El **Módulo 13** (`deck.html#s=13-ia-implementacion-bim`) es la clase asincrónica de IA para
+el curso de implementación BIM del IDU. No pertenece al arco del diplomado, pero vive en el
+mismo sitio y usa el mismo motor. Lo que hay que saber antes de tocarlo:
+
+- **No está en `sessions/manifest.json` a propósito.** Se abre solo por URL. Su encabezado usa
+  `sesion: asincrónica`: el campo `sesion:` admite texto y la portada y la barra lo muestran
+  tal cual.
+- **Sus recursos van con `"sesion": 13`** en `recursos/manifest.json`. Como esa sesión no
+  existe en el manifiesto de sesiones, `doc.html` los muestra abiertos. Son dos grupos:
+  "Módulo 13 · IA para la implementación BIM" (programa, versión de lectura y cuaderno
+  `talleres/taller-13.md`, editable) y "Expediente del caso · Edificio Manzana 7".
+- **La versión de lectura se genera, no se escribe.** `recursos/asincronico/modulo-13-lectura.md`
+  sale del deck con `node docs/recursos/asincronico/deck-a-lectura.js`. No la corrijas a mano:
+  la próxima corrida la pisa. El verificador de abajo la regenera.
+- **Tiene su propio caso: el Edificio Manzana 7**, en `recursos/caso-manzana7/`. Es un edificio
+  ficticio de uso mixto armado alrededor del único modelo disponible para grabar (un `.rvt`
+  solo de estructura). Los elementos del expediente son los del modelo: los exports crudos están en
+  `caso-manzana7/revit/`, sacados con el servidor MCP de Revit, y `generar-expediente.js` les
+  planta los defectos didácticos y produce los CSV de forma determinista, junto con sus copias en Word, Excel y PowerPoint (las arma `ooxml.js`, sin
+  dependencias), y el script imprime las cifras que el deck y el cuaderno citan (criterios sin
+  resistencia, interferencias abiertas, banda de costos). Si una cifra tiene que cambiar, cambiá
+  el script, volvé a generar y revisá deck, cuaderno, programa y notas. Las columnas de
+  `elementos-manzana7` son solo las que el módulo usa y llevan **el nombre exacto del parámetro en
+  Revit** (`Marca de ubicación de pilar`, `Código de montaje`...): si agregás una, nombrala como Revit
+  y citala igual en el catálogo de reglas, el deck y el cuaderno. **Nada del Módulo 13
+  menciona el Corredor Av. Guayacanes**: ni cifras, ni nombres, ni talleres del diplomado.
+- **Registro: español neutro, sin voseo, y *usted* en las instrucciones**, igual que las
+  sesiones 02–09 (`HILO-NARRATIVO.md` §8). Aplica al deck, la lectura, el programa, el cuaderno
+  y el expediente. Las notas del docente (`notas/13-ia-implementacion-bim.md`) sí van en voseo.
+- **Nada real.** El módulo es grabado y ficticio: no cita planes, normas ni productos con nombre y
+  fecha, ni nombra entidades reales en el contenido (el IDU aparece solo como identidad del curso).
+  Con que se parezca a la realidad, alcanza; así no hay nada que verificar antes de grabar.
+- **Todo el paquete se revisa junto.** Deck, lectura, programa, cuaderno, expediente, manifiesto
+  y notas están acoplados: una lámina nueva corre la numeración de las notas, una cifra del caso
+  vive en cuatro archivos. Después de cualquier cambio, `node docs/recursos/asincronico/verificar-modulo-13.js`
+  tiene que dar cero fallas (ver la pregunta frecuente de abajo).
+- **Nada de texto "meta".** Ninguna lámina ni material del estudiante dice "esto ya se vio",
+  "este módulo no repite" o "los doce contenidos del curso". El puente con lo que el curso ya
+  enseñó se dice en el video, y vive en las notas del docente, no en lo que se proyecta o se lee.
+  Cada lámina tiene que aportar algo por sí sola, no justificar por qué está ahí.
+
 ### Cambiar los colores de todo el sitio
 
 Editá el bloque `:root` al inicio de `docs/assets/deck.css`. Cambiando `--accent-1`,
@@ -229,6 +312,7 @@ Al hacer `git push` a `main`, GitHub Pages republica el sitio solo.
 | 2 / 3 columnas | `:::split` / `:::split-3` … `:::` |
 | Tarjeta de vidrio | `:::card [Etiqueta] Título` … `:::` |
 | Aviso | `:::note` / `:::warn` / `:::ok` … `:::` |
+| Esconder hasta el → | `:::spoiler ok` o `:::spoiler plain` … `:::` |
 | Métricas | `:::metrics` con `valor \| etiqueta` … `:::` |
 | Etiquetas | `:::chips` con comas … `:::` |
 | Flujo con flechas | `:::flow` con `A -> *B -> C` … `:::` |
@@ -253,6 +337,14 @@ Sí: con el sitio servido, entrá a `deck.html#s=_plantilla`.
 
 **¿Se pierde algo si NO uso los bloques `:::`?**
 No. El texto normal se ve bien igual. Los bloques solo suben la densidad visual.
+
+**Edité algo del Módulo 13. ¿Qué más tengo que tocar?**
+Todo el paquete se revisa junto, siempre. Corré desde la raíz del repo
+`node docs/recursos/asincronico/verificar-modulo-13.js`: regenera el expediente (CSV, Word,
+Excel, PowerPoint) y la versión de lectura, y verifica cifras, enlaces, registro, texto meta,
+caso viejo, entidades reales, manifiesto y la correspondencia entre las notas y el deck (rangos
+por unidad, lámina del giro, demos). Tiene que dar cero fallas antes de dar el cambio por hecho.
+Si agregás una pieza nueva al paquete, agregale su chequeo al script.
 
 **¿Cómo navego una presentación?**
 Flechas ← →, barra espaciadora, los puntos de abajo, o deslizando en el celular.

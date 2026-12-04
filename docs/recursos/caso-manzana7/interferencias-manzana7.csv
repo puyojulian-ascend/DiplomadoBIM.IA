@@ -1,0 +1,33 @@
+id_interferencia,id_elemento_a,disciplina_a,id_elemento_b,disciplina_b,nivel,eje,tipo,tolerancia_mm,holgura_mm,severidad,estado,asignado_a,fecha_deteccion,version_modelo,observacion
+INT-001,606873,Estructura,DUC-004,Ventilacion,L1_35_Low,B-2,Dura,0,-12,Alta,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,Ducto principal de extraccion cruza la viga
+INT-002,606606,Estructura,RAM-01,Arquitectura,Parking,B.1-2,Blanda,25,10,Alta,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,Columna invade la holgura de la rampa vehicular
+INT-003,606584,Estructura,TUB-008,Hidrosanitaria,Parking,B.1-4,Blanda,25,21,Media,En revision,Consorcio Paramo,02/07/2025,MOD-FED-v4,
+INT-004,606163,Estructura,TUB-011,Hidrosanitaria,Parking,D-5,Dura,0,-30,ALTA,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,Bajante atraviesa la columna
+INT-005,606877,Estructura,DUC-005,Ventilacion,L1_37_Med,A-4,Blanda,25,18,Media,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v3,
+INT-006,606875,Estructura,DUC-006,Ventilacion,L1_35_Low,C-4,Dura,0,-8,Critica,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-007,671001,Estructura,TUB-002,Hidrosanitaria,Top of Footing,A-1,Blanda,25,22,Baja,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v3,
+INT-008,773528,Estructura,TUB-014,Hidrosanitaria,Parking,C-2,Dura,0,-45,Alta,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,Colector atraviesa la losa sin pase previsto
+INT-009,670327,Estructura,TUB-017,Hidrosanitaria,L1_37_Med,C-5,Blanda,25,15,Media,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-010,607456,Estructura,DUC-009,Ventilacion,Parking,D-2,Blanda,25,5,Alta,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-011,606879,Estructura,DUC-012,Ventilacion,L1_37_Med,A-2,Blanda,25,12,Media,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v3,
+INT-012,608224,Estructura,CAN-03,Electrica,L1_37_Med,A-4,Blanda,25,24,Baja,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-013,606331,Estructura,DUC-010,Ventilacion,Parking,D-8,Dura,0,-15,Alta,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-013,606331,Estructura,DUC-010,Ventilacion,Parking,D-8,Dura,0,-15,Alta,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-014,606358,Estructura,DUC-013,Ventilacion,Parking,B.1-7,Dura,0,-18,Alta,Abierta,Consorcio Paramo,2025-06-25,MOD-FED-v3,
+INT-015,606881,Estructura,TUB-016,Hidrosanitaria,L1_37_Med,C-3,Blanda,25,20,Media,Cerrada,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-016,606883,Estructura,BAN-02,Electrica,L1_37_Med,B-4,Dura,0,-20,Alta,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,Bandeja portacables cruza la viga
+INT-017,687839,Estructura,DUC-022,Ventilacion,L2,A-5,Blanda,25,9,Media,Abierta,Consorcio Paramo,02/07/2025,MOD-FED-v3,
+INT-018,600852,Estructura,TUB-020,Hidrosanitaria,Top of Footing,A-2,Dura,0,-60,Critica,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,Tuberia de drenaje atraviesa el muro de contencion
+INT-019,606596,Estructura,RAM-01,Arquitectura,Parking,B.1-3,Dura,0,-120,Alta,Cerrada,Consorcio Paramo,2025-06-25,MOD-FED-v3,
+INT-020,608216,Estructura,MUR-A-07,Arquitectura,L1_37_Med,C-4,Blanda,25,23,Baja,Cerrada,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-021,711731,Estructura,DUC-015,Ventilacion,Parking,A-6,Dura,0,,Alta,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-022,606885,Estructura,TUB-019,Hidrosanitaria,L1_37_Med,C-1,Blanda,25,16,Media,,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-023,680685,Estructura,DUC-019,Ventilacion,Elevator Pit,A-6,Blanda,25,11,Media,Por revisar,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-024,606889,Estructura,DUC-021,Ventilacion,L1_43_High,D-2,Dura,0,,ALTA,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-025,711730,Estructura,TUB-021,Hidrosanitaria,Parking,A-7,Blanda,25,19,Media,Cerrado ,Consorcio Paramo,02/07/2025,MOD-FED-v4,
+INT-026,606099,Estructura,DUC-018,Ventilacion,Parking,B-6,Dura,0,-10,Alta,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-027,608386,Estructura,DUC-028,Ventilacion,L2 TOS,C-2,Dura,0,-6,Media,Cerrada,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-028,773528,Estructura,TUB-015,Hidrosanitaria,Parking,B-4,Blanda,25,14,Media,Abierta,Consorcio Paramo,2025-06-25,MOD-FED-v3,
+INT-029,608446,Estructura,DUC-030,Ventilacion,L2 TOS,B-3,Dura,0,-25,Alta,Abierta,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-030,630213,Estructura,CAN-05,Electrica,L1_37_Med,B-4,Blanda,25,17,Baja,Cerrada,Consorcio Paramo,2025-07-02,MOD-FED-v4,
+INT-031,606891,Estructura,DUC-007,Ventilacion,L1_35_Low,C-5,Blanda,25,13,Media,Abierta,Consorcio Paramo,2025-06-25,MOD-FED-v3,
